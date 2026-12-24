@@ -1,0 +1,2 @@
+My notes
+Learning Git basics
